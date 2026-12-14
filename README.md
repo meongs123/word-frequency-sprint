@@ -85,3 +85,9 @@ separately.
   relies on it (bytes outside that range would alias in packed keys).
 - Offsets and counts are `uint32`: input must be < 4 GiB and no word may
   occur ≥ 2³² times. Both are far outside the test envelope.
+
+![make.fun](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636.svg)
+![rank](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/meongs123/word-frequency-sprint/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/meongs123/word-frequency-sprint/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636
