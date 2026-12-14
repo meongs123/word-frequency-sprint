@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'fs';
 
-// Top-10 word frequency. Input: lowercase ASCII words separated by whitespace.
+// Top-10 word frequency sprint. Input: lowercase ASCII words separated by whitespace.
 // Modes: if /input contains *.in files, process each to /output/<id>.out;
 // otherwise read stdin and write stdout.
 // Output: "<word> <count>" per line, count desc, then word asc. Max 10 lines.
